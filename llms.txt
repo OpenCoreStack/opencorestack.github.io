@@ -1,0 +1,5 @@
+# OpenCoreStack
+> Open-source developer tools by OpenCoreStack.
+
+## Projects
+- [OpenGridX](https://opencorestack.github.io/OpenGridX/llms.txt): high-performance React DataGrid (@opencorestack/opengridx)
